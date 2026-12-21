@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Velssura</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 900px; margin: 0 auto;
+           padding: 20px; text-align: center; background: #F5EFE3; color: #55161C; }
+    header { display: flex; justify-content: space-between; align-items: center; }
+    .logo { width: 80px; border-radius: 50%; }
+    nav a { color: #55161C; margin-left: 20px; text-decoration: none; }
+    .portada { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+    .portada > * { flex: 1 1 300px; }
+    .portada div { background: #E8D3C4; border-radius: 16px; padding: 30px; text-align: left; }
+    .portada img { width: 100%; height: 350px; object-fit: cover; border-radius: 16px; }
+    h1 { font-size: 48px; line-height: 1.1; }
+    .boton { display: inline-block; background: #7F2830; color: white;
+             padding: 12px 24px; border-radius: 30px; text-decoration: none; }
+    ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 0; list-style: none; }
+    li { background: #E0D8C6; border-radius: 12px; padding: 24px; }
+    footer { margin-top: 40px; }
+    footer a { color: #7F2830; }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="logo.jpeg" alt="Logo de Velssura">
+    <nav><a href="#productos">Productos</a> <a href="#contacto">Contacto</a></nav>
+  </header>
+
+  <section class="portada">
+    <div>
+      <h1>Siéntete increíble</h1>
+      <p>De pies a cabeza, en Velssura.</p>
+      <a class="boton" href="#productos">Ver productos</a>
+    </div>
+    <img src="foto1.jpeg" alt="Producto destacado">
+  </section>
+
+  <h2 id="productos">Lo que encuentras</h2>
+  <ul>
+    <li>Ropa</li>
+    <li>Ropa interior para dama y caballero</li>
+    <li>Lencería</li>
+    <li>Pijamas</li>
+    <li>Perfumes</li>
+    <li>Accesorios para el cabello</li>
+  </ul>
+
+  <p>Para consentirte o dar un regalo especial, en Velssura tenemos algo para ti.</p>
+  <a id="contacto" class="boton" href="https://wa.me/5217772582248">¡Mándanos mensaje!</a>
+
+  <footer>
+    <p>Síguenos en <a href="https://www.instagram.com/velssura?lqvp=MTZsd3p1am14cGYx">Instagram</a></p>
+  </footer>
+</body>
+</html>
