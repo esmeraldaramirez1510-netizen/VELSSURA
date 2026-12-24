@@ -21,6 +21,8 @@
     li { background: #E0D8C6; border-radius: 12px; padding: 24px; }
     footer { margin-top: 40px; }
     footer a { color: #7F2830; }
+    .galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.galeria img { width: 100%; height: 260px; object-fit: cover; border-radius: 12px; }
   </style>
 </head>
 <body>
@@ -38,19 +40,27 @@
     <img src="foto1.jpeg" alt="Producto destacado">
   </section>
 
-  <h2 id="productos">Lo que encuentras</h2>
-  <ul>
-    <li>Ropa</li>
-    <li>Ropa interior para dama y caballero</li>
-    <li>Lencería</li>
-    <li>Pijamas</li>
-    <li>Perfumes</li>
-    <li>Accesorios para el cabello</li>
-  </ul>
+   <h2 id="productos">Pijamas</h2>
+  <div class="galeria">
+    <img loading="lazy" src="fotopijama1.jpeg" alt="Pijama 1">
+    <img loading="lazy" src="fotopijama2.jpeg" alt="Pijama 2">
+    <img loading="lazy" src="fotopijama3.jpeg" alt="Pijama 3">
+    <img loading="lazy" src="fotopijama4.jpeg" alt="Pijama 4">
+    <img loading="lazy" src="fotopijama5.jpeg" alt="Pijama 5">
+    <img loading="lazy" src="fotopijama6.jpeg" alt="Pijama 6">
+    <img loading="lazy" src="fotopijama7.jpeg" alt="Pijama 7">
+    <img loading="lazy" src="fotopijama8.jpeg" alt="Pijama 8">
+    <img loading="lazy" src="fotopijama9.jpeg" alt="Pijama 9">
+    <img loading="lazy" src="fotopijama10.jpeg" alt="Pijama 10">
+    <img loading="lazy" src="fotopijama11.jpeg" alt="Pijama 11">
+    <img loading="lazy" src="fotopijama12.jpeg" alt="Pijama 12">
+    <img loading="lazy" src="fotopijama13.jpeg" alt="Pijama 13">
+    <img loading="lazy" src="fotopijama14.jpeg" alt="Pijama 14">
+    <img loading="lazy" src="fotopijama15.jpeg" alt="Pijama 15">
+  </div>
 
   <p>Para consentirte o dar un regalo especial, en Velssura tenemos algo para ti.</p>
   <a id="contacto" class="boton" href="https://wa.me/5217772582248">¡Mándanos mensaje!</a>
-
   <footer>
     <p>Síguenos en <a href="https://www.instagram.com/velssura?lqvp=MTZsd3p1am14cGYx">Instagram</a></p>
   </footer>
