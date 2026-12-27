@@ -4,78 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Velssura</title>
-  <style>
-    body { font-family: Georgia, serif; max-width: 900px; margin: 0 auto;
-           padding: 20px; text-align: center; background: #F5EFE3; color: #55161C; }
-    header { display: flex; justify-content: space-between; align-items: center; }
-    .logo { width: 80px; border-radius: 50%; }
-    nav a { color: #55161C; margin-left: 20px; text-decoration: none; }
-    .portada { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
-    .portada > * { flex: 1 1 300px; }
-    .portada div { background: #E8D3C4; border-radius: 16px; padding: 30px; text-align: left; }
-    .portada img { width: 100%; height: 350px; object-fit: cover; border-radius: 16px; }
-    h1 { font-size: 48px; line-height: 1.1; }
-    .boton { display: inline-block; background: #7F2830; color: white;
-             padding: 12px 24px; border-radius: 30px; text-decoration: none; }
-    ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 0; list-style: none; }
-    li { background: #E0D8C6; border-radius: 12px; padding: 24px; }
-    footer { margin-top: 40px; }
-    footer a { color: #7F2830; }
-    #visor { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.85);
-         align-items: center; justify-content: center; z-index: 10; }
-#visor img { max-width: 95%; max-height: 95%; border-radius: 8px; }
-    .galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
-.galeria img { width: 100%; height: 260px; object-fit: contain; background: #E8D3C4; border-radius: 12px; cursor: zoom-in; }
-  </style>
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
   <header>
     <img class="logo" src="Logo.jpeg" alt="Logo de Velssura">
-    <nav><a href="#productos">Productos</a> <a href="#contacto">Contacto</a></nav>
+    <nav><a href="index.html">Inicio</a></nav>
   </header>
 
   <section class="portada">
     <div>
       <h1>Siéntete increíble</h1>
       <p>De pies a cabeza, en Velssura.</p>
-      <a class="boton" href="#productos">Ver productos</a>
+      <a class="boton" href="pijamas.html">Ver productos</a>
     </div>
     <img src="foto1.jpeg" alt="Producto destacado">
   </section>
 
-   <h2 id="productos">Pijamas</h2>
-  <div class="galeria">
-    <img loading="lazy" src="pijamas/ninos/fotopijama1.jpeg" alt="Pijama 1">
-    <img loading="lazy" src="pijamas/ninos/fotopijama2.jpeg" alt="Pijama 2">
-    <img loading="lazy" src="pijamas/ninos/fotopijama3.jpeg" alt="Pijama 3">
-    <img loading="lazy" src="pijamas/ninos/fotopijama4.jpeg" alt="Pijama 4">
-    <img loading="lazy" src="pijamas/ninos/fotopijama5.jpeg" alt="Pijama 5">
-    <img loading="lazy" src="pijamas/ninos/fotopijama6.jpeg" alt="Pijama 6">
-    <img loading="lazy" src="pijamas/ninos/fotopijama7.jpeg" alt="Pijama 7">
-    <img loading="lazy" src="pijamas/ninos/fotopijama8.jpeg" alt="Pijama 8">
-    <img loading="lazy" src="pijamas/ninos/fotopijama9.jpeg" alt="Pijama 9">
-    <img loading="lazy" src="pijamas/ninos/fotopijama10.jpeg" alt="Pijama 10">
-    <img loading="lazy" src="pijamas/ninos/fotopijama11.jpeg" alt="Pijama 11">
-    <img loading="lazy" src="pijama/ninos/fotopijama12.jpeg" alt="Pijama 12">
-    <img loading="lazy" src="pijamas/ninos/fotopijama13.jpeg" alt="Pijama 13">
-    <img loading="lazy" src="pijamas/ninos/fotopijama14.jpeg" alt="Pijama 14">
-    <img loading="lazy" src="pijamas/ninos/fotopijama15.jpeg" alt="Pijama 15">
-
+  <h2>Nuestros productos</h2>
+  <div class="categorias">
+    <a href="pijamas.html">Pijamas</a>
   </div>
 
   <p>Para consentirte o dar un regalo especial, en Velssura tenemos algo para ti.</p>
-  <a id="contacto" class="boton" href="https://wa.me/5217772582248">¡Mándanos mensaje!</a>
+  <a class="boton" href="https://wa.me/527772582248">¡Mándanos mensaje!</a>
+
   <footer>
     <p>Síguenos en <a href="https://www.instagram.com/velssura?lqvp=MTZsd3p1am14cGYx">Instagram</a></p>
   </footer>
-  <div id="visor" onclick="this.style.display='none'"><img id="visor-img" alt=""></div>
-<script>
-  document.querySelectorAll('.galeria img').forEach(img => {
-    img.addEventListener('click', () => {
-      document.getElementById('visor-img').src = img.src;
-      document.getElementById('visor').style.display = 'flex';
-    });
-  });
-</script>
 </body>
 </html>
