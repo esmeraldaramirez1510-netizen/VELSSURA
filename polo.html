@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playeras Polo | Velssura</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <img class="logo" src="Logo.jpeg" alt="Logo de Velssura">
+    <nav><a href="index.html">Inicio</a></nav>
+  </header>
+
+  <div class="categorias">
+    <a class="activo" href="polo.html">Playeras Polo</a>
+  </div>
+
+  <h2>Playeras polo</h2>
+
+<div class="filtros">
+  <button onclick="filtrar('todas')">Todas</button>
+  <button onclick="filtrar('mujer')">Mujer</button>
+  <button onclick="filtrar('hombre')">Hombre</button>
+</div>
+
+<div class="galeria">
+  <figure data-genero="mujer">
+    <img loading="lazy" src="polos/polomujer/gm/polomg1.jpeg" alt="Polo mujer 1">
+    <figcaption>Tallas: G</figcaption>
+  </figure>
+  <figure data-genero="mujer">
+    <img loading="lazy" src="polos/polomujer/gm/polomg2.jpeg" alt="Polo mujer 2">
+    <figcaption>Tallas: G</figcaption>
+  </figure>
+  <figure data-genero="hombre">
+    <img loading="lazy" src="polos/polohombre/chh/polohch1.jpeg" alt="Polo hombre 1">
+    <figcaption>Tallas: CH</figcaption>
+  </figure>
+</div>
+  <a class="boton" href="https://wa.me/527772582248">¡Pregunta por tu favorita!</a>
+
+  <div id="visor" onclick="this.style.display='none'"><img id="visor-img" alt=""></div>
+  <script>
+    document.querySelectorAll('.galeria img').forEach(img => {
+      img.addEventListener('click', () => {
+        document.getElementById('visor-img').src = img.src;
+        document.getElementById('visor').style.display = 'flex';
+      });
+    });
+  </script>
+</body>
+</html>
