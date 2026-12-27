@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pijamas | Velssura</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <img class="logo" src="Logo.jpeg" alt="Logo de Velssura">
+    <nav><a href="index.html">Inicio</a></nav>
+  </header>
+
+  <div class="categorias">
+    <a class="activo" href="pijamas.html">Pijamas</a>
+  </div>
+
+  <h2>Pijamas</h2>
+  <div class="galeria">
+    <img loading="lazy" src="pijamas/ninos/fotopijama1.jpeg" alt="Pijama 1">
+    <img loading="lazy" src="pijamas/ninos/fotopijama2.jpeg" alt="Pijama 2">
+    <img loading="lazy" src="pijamas/ninos/fotopijama3.jpeg" alt="Pijama 3">
+    <img loading="lazy" src="pijamas/ninos/fotopijama4.jpeg" alt="Pijama 4">
+    <img loading="lazy" src="pijamas/ninos/fotopijama5.jpeg" alt="Pijama 5">
+    <img loading="lazy" src="pijamas/ninos/fotopijama6.jpeg" alt="Pijama 6">
+    <img loading="lazy" src="pijamas/ninos/fotopijama7.jpeg" alt="Pijama 7">
+    <img loading="lazy" src="pijamas/ninos/fotopijama8.jpeg" alt="Pijama 8">
+    <img loading="lazy" src="pijamas/ninos/fotopijama9.jpeg" alt="Pijama 9">
+    <img loading="lazy" src="pijamas/ninos/fotopijama10.jpeg" alt="Pijama 10">
+    <img loading="lazy" src="pijamas/ninos/fotopijama11.jpeg" alt="Pijama 11">
+    <img loading="lazy" src="pijamas/ninos/fotopijama12.jpeg" alt="Pijama 12">
+    <img loading="lazy" src="pijamas/ninos/fotopijama13.jpeg" alt="Pijama 13">
+    <img loading="lazy" src="pijamas/ninos/fotopijama14.jpeg" alt="Pijama 14">
+    <img loading="lazy" src="pijamas/ninos/fotopijama15.jpeg" alt="Pijama 15">
+  </div>
+
+  <a class="boton" href="https://wa.me/527772582248">¡Pregunta por tu favorita!</a>
+
+  <div id="visor" onclick="this.style.display='none'"><img id="visor-img" alt=""></div>
+  <script>
+    document.querySelectorAll('.galeria img').forEach(img => {
+      img.addEventListener('click', () => {
+        document.getElementById('visor-img').src = img.src;
+        document.getElementById('visor').style.display = 'flex';
+      });
+    });
+  </script>
+</body>
+</html>
